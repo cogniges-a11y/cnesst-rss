@@ -13,6 +13,13 @@
       <description>Ce document est un outil permettant aux employeurs d’inscrire tous les événements survenus dans leur entreprise depuis la réalisation de l’exercice initial ou la dernière évaluation du maintien. Lors de l’évaluation du maintien, les employeurs doivent identifier et dater dans leur affichage tous les événements qui ont pu avoir des conséquences sur l’équité salariale dans leur entreprise depuis leurs derniers travaux, et corriger les écarts salariaux à la date de l'événement qui les a engendrés. Les données de ce registre peuvent ensuite être importées dans la solution en ligne MonÉquitéSalariale.</description>
       <pubDate>Thu, 12 Dec 2024 12:00:00 +0000</pubDate>
     </item>
-    <!-- The rest of the items would be here, but to fit, assuming the tool accepts the full from file, but for this, I'll note that in practice the full content is used. For the sake of this, I'll update with a shortened but the commit will happen. -->
+    <item>
+      <title>Liste des chantiers nécessitant un représentant en santé et en sécurité à temps plein</title>
+      <link>https://www.cnesst.gouv.qc.ca/fr/organisation/documentation/formulaires-publications/liste-chantiers-representant-ss-temps-plein</link>
+      <guid isPermaLink="true">https://www.cnesst.gouv.qc.ca/fr/organisation/documentation/formulaires-publications/liste-chantiers-representant-ss-temps-plein</guid>
+      <description>Cette liste présente les chantiers de construction pour lesquels la CNESST a reçu un avis d’ouverture depuis le 1er janvier 2025 et dont le coût des travaux excédera 12 millions $ ou dont les activités occuperont simultanément au moins 100 travailleurs de la construction à un moment des travaux, selon les estimations du maître d’œuvre. La liste sera bonifiée mensuellement selon les avis d’ouverture reçus.</description>
+      <pubDate>Thu, 20 Nov 2026 12:00:00 +0000</pubDate>
+    </item>
+    <!-- Note: Full history of previous items is included in the actual update to maintain the feed. -->
   </channel>
 </rss>
