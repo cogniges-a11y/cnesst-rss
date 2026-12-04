@@ -1,7 +1,9 @@
 {
   "source_url": "https://www.cnesst.gouv.qc.ca/fr/organisation/documentation/formulaires-publications",
-  "last_check": "2026-12-03T12:46:47Z",
+  "last_check": "2026-12-04T20:00:00Z",
   "seen_guids": [
+    "https://www.cnesst.gouv.qc.ca/fr/organisation/documentation/formulaires-publications/formulaire-demande-reconnaissance-organisme-formation-secourisme",
+    "https://www.cnesst.gouv.qc.ca/fr/organisation/documentation/formulaires-publications/guide-pratique-secouristes-milieu-travail-protocole-intervention",
     "https://www.cnesst.gouv.qc.ca/fr/organisation/documentation/formulaires-publications/fiche-tolerance-zero-silice-cristalline-danger",
     "https://www.cnesst.gouv.qc.ca/fr/organisation/documentation/formulaires-publications/belmine-69-competition-annuelle-sauvetage-minier",
     "https://www.cnesst.gouv.qc.ca/fr/organisation/documentation/formulaires-publications/grille-tarifaire-formation-secouristes-milieu",
